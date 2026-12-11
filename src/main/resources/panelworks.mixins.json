@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.encdata.panelworks.client.gui.ore.input",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OreKeyboardMixin", "OreMouseMixin", "OreEntityRenderDispatcherAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
